@@ -1,0 +1,18 @@
+import random
+
+# ✅ 1. Variável com todos os caracteres possíveis
+caracteres = "+-/*!&$#?=@abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+# ✅ 2. Pedir ao usuário o comprimento da senha
+comprimento_senha = int(input("Digite o comprimento da senha: "))
+
+# ✅ 3. Variável para armazenar a senha gerada
+senha_gerada = ""
+
+# ✅ 4. Loop para gerar a senha
+for i in range(comprimento_senha):
+    caractere = random.choice(caracteres)
+    senha_gerada += caractere
+
+# ✅ 5. Exibir a senha no console
+print("Senha gerada:", senha_gerada)
